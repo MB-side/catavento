@@ -1,8 +1,8 @@
 {
   "ansg": {
     "status": "unchanged",
-    "startedAt": "2026-11-29T22:45:58.327Z",
-    "finishedAt": "2026-11-29T22:46:02.582Z",
+    "startedAt": "2026-12-01T07:10:15.695Z",
+    "finishedAt": "2026-12-01T07:10:19.785Z",
     "recordsFound": 246,
     "recordsChanged": 0,
     "warnings": [
@@ -40,24 +40,24 @@
     ],
     "sourceVersion": "4|\"904\"",
     "guardDecision": "accepted",
-    "lastSuccessAt": "2026-11-29T22:46:02.582Z",
+    "lastSuccessAt": "2026-12-01T07:10:19.785Z",
     "contentHash": "46cd885208021cba1bd79be78c8cd7d7ebcec39a37d2973515259f6141750908"
   },
   "safa": {
     "status": "ok",
-    "startedAt": "2026-11-24T02:58:12.535Z",
-    "finishedAt": "2026-11-24T03:01:43.066Z",
-    "recordsFound": 116,
-    "recordsChanged": 116,
+    "startedAt": "2026-12-01T07:06:55.294Z",
+    "finishedAt": "2026-12-01T07:10:15.694Z",
+    "recordsFound": 117,
+    "recordsChanged": 117,
     "warnings": [],
     "guardDecision": "accepted",
-    "lastSuccessAt": "2026-11-24T03:01:43.066Z",
-    "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+    "lastSuccessAt": "2026-12-01T07:10:15.695Z",
+    "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
   },
   "pge": {
     "status": "failed",
-    "startedAt": "2026-11-29T22:46:02.582Z",
-    "finishedAt": "2026-11-29T22:46:03.357Z",
+    "startedAt": "2026-12-01T07:10:19.785Z",
+    "finishedAt": "2026-12-01T07:10:20.551Z",
     "recordsFound": 0,
     "recordsChanged": 0,
     "warnings": [
@@ -78,6 +78,9 @@
       "Western Victorian Hang Gliding Club Inc: website not read (robots.txt does not allow https://www.wvhgc.tidyhq.com/)",
       "Hawkes Bay club: website not read (robots.txt does not allow https://www.soarhawkesbay.co.nz)"
     ],
+    "guardDecision": "accepted",
+    "lastSuccessAt": "2026-11-29T22:50:41.609Z",
+    "contentHash": "4fcad1c90d5a41f970b4010d64b5e64277719c8789f87e370f8206037f7c6985",
     "info": [
       "ACT Hang-gliding and Paragliding Association (ACTHPA): its website names 7 of the 8 sites listed for it",
       "Blue Mountains Hang Gliding Club Inc: nothing to collect",
@@ -112,9 +115,6 @@
       "Southern club: nothing to collect",
       "Tasman club: nothing to collect",
       "Wellington club: nothing to collect"
-    ],
-    "guardDecision": "accepted",
-    "lastSuccessAt": "2026-11-29T22:50:41.609Z",
-    "contentHash": "4fcad1c90d5a41f970b4010d64b5e64277719c8789f87e370f8206037f7c6985"
+    ]
   }
 }

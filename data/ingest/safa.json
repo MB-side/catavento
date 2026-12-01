@@ -1,7 +1,7 @@
 {
   "providerId": "safa",
-  "fetchedAt": "2026-11-24T02:58:12.535Z",
-  "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac",
+  "fetchedAt": "2026-12-01T07:06:55.294Z",
+  "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b",
   "orgs": [
     {
       "id": "safa:club:ACTHPA",
@@ -17,9 +17,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=ACTHPA",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -35,9 +35,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=AL",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -54,9 +54,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=BB",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -74,9 +74,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=CB",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -94,9 +94,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=CC",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -113,9 +113,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=CG",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -133,9 +133,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=CN",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -151,9 +151,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=DB",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -170,9 +170,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=DS",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -188,9 +188,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=FTC",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -206,9 +206,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=HF",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -224,9 +224,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=HGAWA",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -243,9 +243,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=IL",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -262,9 +262,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=LB",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -281,9 +281,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=MH",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -300,9 +300,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=MN",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -320,9 +320,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=NB",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -339,9 +339,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=NC",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -357,9 +357,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=NQLD",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -376,9 +376,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=NSWHPA",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -396,9 +396,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=NSWPC",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -416,9 +416,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=NV",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -435,9 +435,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=PC",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -454,9 +454,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=PFI",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -472,9 +472,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=SAHPGA",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -492,9 +492,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=SCFFA",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -511,9 +511,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=SEQLD",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -529,9 +529,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=SH",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -549,9 +549,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=SK",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -569,9 +569,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=SP",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -587,9 +587,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=STF",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -605,9 +605,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=SWAir",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -623,9 +623,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=THPA",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -642,9 +642,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=TM",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -660,9 +660,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=UMFFI",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -679,9 +679,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=VHPA",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -698,9 +698,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=VT",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -717,9 +717,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=WSP",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -736,9 +736,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=WV",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -756,9 +756,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/find-a-club/club/?id=WW",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -777,9 +777,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -798,9 +798,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -820,9 +820,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -841,9 +841,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -862,9 +862,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -878,14 +878,15 @@
       "emailPublic": "info@cloudbaseparagliding.com.au",
       "phonePublic": "0407 918 099",
       "disciplines": [
-        "PG"
+        "PG",
+        "PPG"
       ],
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -903,9 +904,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -924,9 +925,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -945,9 +946,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -966,9 +967,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -982,14 +983,15 @@
       "emailPublic": "learn@highadventure.com.au",
       "phonePublic": "0429 844 961",
       "disciplines": [
-        "PG"
+        "PG",
+        "PPG"
       ],
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1003,14 +1005,15 @@
       "emailPublic": "fly@greatoceanroadparagliding.com.au",
       "phonePublic": "0490 836 441",
       "disciplines": [
-        "PG"
+        "PG",
+        "PPG"
       ],
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1029,9 +1032,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1045,14 +1048,15 @@
       "emailPublic": "godfrey@flymanilla.com",
       "phonePublic": "02 6785 6545",
       "disciplines": [
-        "PG"
+        "PG",
+        "PPG"
       ],
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1065,14 +1069,15 @@
       "emailPublic": "Daniel@starresorts.com.au",
       "phonePublic": "0427 888 893",
       "disciplines": [
-        "PG"
+        "PG",
+        "PPG"
       ],
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1091,9 +1096,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1112,9 +1117,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1128,14 +1133,15 @@
       "emailPublic": "fly@northsideparagliding.com.au",
       "phonePublic": "0402 027 928",
       "disciplines": [
-        "PG"
+        "PG",
+        "PPG"
       ],
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1154,9 +1160,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1175,9 +1181,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1196,9 +1202,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1217,9 +1223,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1238,9 +1244,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1258,9 +1264,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1279,9 +1285,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1300,9 +1306,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1321,9 +1327,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1342,9 +1348,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1363,9 +1369,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1379,14 +1385,15 @@
       "emailPublic": "matt.fox@tribalflight.com.au",
       "phonePublic": "0428280666",
       "disciplines": [
-        "PG"
+        "PG",
+        "PPG"
       ],
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1405,9 +1412,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     },
     {
@@ -1426,9 +1433,9 @@
       "source": {
         "providerId": "safa",
         "url": "https://safa.asn.au/learn-to-fly/flight-schools/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     }
   ],
@@ -1449,9 +1456,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/event/forbes-flatlands-hang-gliding-championships-2027/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1470,9 +1477,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/event/corryong-cup-hang-gliding-competition/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1491,9 +1498,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/event/bright-open-2027-paragliding-competition/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1512,9 +1519,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/event/corryong-paragliding-open-2027/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1531,9 +1538,30 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/event/corryong-sports-cup-2027/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
+        }
+      ]
+    },
+    {
+      "id": "event:safa:71962",
+      "title": "Women’s Fly-In 2027",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "type": "fly_in",
+      "disciplines": [],
+      "locationText": "Flowerdale",
+      "country": "AU",
+      "regionCode": "AU-VIC",
+      "url": "https://safa.asn.au/event/womens-fly-in-2027/",
+      "sources": [
+        {
+          "providerId": "safa",
+          "url": "https://safa.asn.au/event/womens-fly-in-2027/",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
+          "licence": "facts",
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     }
@@ -1550,9 +1578,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1567,9 +1595,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1584,9 +1612,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1601,9 +1629,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1618,9 +1646,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1635,9 +1663,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1652,9 +1680,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1669,9 +1697,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1686,9 +1714,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1703,9 +1731,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1720,9 +1748,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1737,9 +1765,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1754,9 +1782,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1771,9 +1799,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1788,9 +1816,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1805,9 +1833,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1822,9 +1850,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1839,9 +1867,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1856,9 +1884,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1873,9 +1901,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1890,9 +1918,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1907,9 +1935,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1924,9 +1952,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1941,9 +1969,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1958,9 +1986,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1975,9 +2003,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -1992,9 +2020,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2009,9 +2037,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2026,9 +2054,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2043,9 +2071,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2060,9 +2088,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2077,9 +2105,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2094,9 +2122,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2111,9 +2139,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2128,9 +2156,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2145,9 +2173,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2162,9 +2190,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2179,9 +2207,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     },
@@ -2196,9 +2224,9 @@
         {
           "providerId": "safa",
           "url": "https://safa.asn.au/pilot-tools/resources/",
-          "fetchedAt": "2026-11-24T02:58:12.537Z",
+          "fetchedAt": "2026-12-01T07:06:55.295Z",
           "licence": "facts",
-          "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+          "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
         }
       ]
     }

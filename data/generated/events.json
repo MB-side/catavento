@@ -15,9 +15,9 @@
       {
         "providerId": "safa",
         "url": "https://safa.asn.au/event/forbes-flatlands-hang-gliding-championships-2027/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     ],
     "organiserOrgId": "org:au:moyes-hang-gliding-academy"
@@ -37,9 +37,30 @@
       {
         "providerId": "safa",
         "url": "https://safa.asn.au/event/corryong-cup-hang-gliding-competition/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
+      }
+    ]
+  },
+  {
+    "id": "event:safa:71962",
+    "title": "Women’s Fly-In 2027",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-10",
+    "type": "fly_in",
+    "disciplines": [],
+    "locationText": "Flowerdale",
+    "country": "AU",
+    "regionCode": "AU-VIC",
+    "url": "https://safa.asn.au/event/womens-fly-in-2027/",
+    "sources": [
+      {
+        "providerId": "safa",
+        "url": "https://safa.asn.au/event/womens-fly-in-2027/",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
+        "licence": "facts",
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     ]
   },
@@ -58,9 +79,9 @@
       {
         "providerId": "safa",
         "url": "https://safa.asn.au/event/bright-open-2027-paragliding-competition/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     ]
   },
@@ -79,9 +100,9 @@
       {
         "providerId": "safa",
         "url": "https://safa.asn.au/event/corryong-paragliding-open-2027/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     ]
   },
@@ -98,9 +119,9 @@
       {
         "providerId": "safa",
         "url": "https://safa.asn.au/event/corryong-sports-cup-2027/",
-        "fetchedAt": "2026-11-24T02:58:12.537Z",
+        "fetchedAt": "2026-12-01T07:06:55.295Z",
         "licence": "facts",
-        "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+        "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
       }
     ]
   }

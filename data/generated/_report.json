@@ -9,7 +9,7 @@
       "resources": 27,
       "providers": 24,
       "offerings": 1,
-      "events": 5,
+      "events": 6,
       "notices": 41,
       "overviewSites": 9397
     },
@@ -616,8 +616,8 @@
   "providers": {
     "ansg": {
       "status": "unchanged",
-      "startedAt": "2026-11-29T22:45:58.327Z",
-      "finishedAt": "2026-11-29T22:46:02.582Z",
+      "startedAt": "2026-12-01T07:10:15.695Z",
+      "finishedAt": "2026-12-01T07:10:19.785Z",
       "recordsFound": 246,
       "recordsChanged": 0,
       "warnings": [
@@ -654,25 +654,25 @@
         "Black Cliffs: wind directions not readable (\"none\")"
       ],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-11-29T22:46:02.582Z",
+      "lastSuccessAt": "2026-12-01T07:10:19.785Z",
       "contentHash": "46cd885208021cba1bd79be78c8cd7d7ebcec39a37d2973515259f6141750908",
       "sourceVersion": "4|\"904\""
     },
     "safa": {
       "status": "ok",
-      "startedAt": "2026-11-24T02:58:12.535Z",
-      "finishedAt": "2026-11-24T03:01:43.066Z",
-      "recordsFound": 116,
-      "recordsChanged": 116,
+      "startedAt": "2026-12-01T07:06:55.294Z",
+      "finishedAt": "2026-12-01T07:10:15.694Z",
+      "recordsFound": 117,
+      "recordsChanged": 117,
       "warnings": [],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-11-24T03:01:43.066Z",
-      "contentHash": "b5e992f71af7fdf182e07462bdc60ece459d1c42da4e94e432c9bd8219b127ac"
+      "lastSuccessAt": "2026-12-01T07:10:15.695Z",
+      "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
     },
     "pge": {
       "status": "failed",
-      "startedAt": "2026-11-29T22:46:02.582Z",
-      "finishedAt": "2026-11-29T22:46:03.357Z",
+      "startedAt": "2026-12-01T07:10:19.785Z",
+      "finishedAt": "2026-12-01T07:10:20.551Z",
       "recordsFound": 0,
       "recordsChanged": 0,
       "warnings": [
