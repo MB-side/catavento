@@ -1,8 +1,8 @@
 {
   "ansg": {
     "status": "unchanged",
-    "startedAt": "2026-12-01T07:10:15.695Z",
-    "finishedAt": "2026-12-01T07:10:19.785Z",
+    "startedAt": "2026-12-02T13:59:12.128Z",
+    "finishedAt": "2026-12-02T13:59:16.649Z",
     "recordsFound": 246,
     "recordsChanged": 0,
     "warnings": [
@@ -40,7 +40,7 @@
     ],
     "sourceVersion": "4|\"904\"",
     "guardDecision": "accepted",
-    "lastSuccessAt": "2026-12-01T07:10:19.785Z",
+    "lastSuccessAt": "2026-12-02T13:59:16.649Z",
     "contentHash": "46cd885208021cba1bd79be78c8cd7d7ebcec39a37d2973515259f6141750908"
   },
   "safa": {
@@ -56,8 +56,8 @@
   },
   "pge": {
     "status": "failed",
-    "startedAt": "2026-12-01T07:10:19.785Z",
-    "finishedAt": "2026-12-01T07:10:20.551Z",
+    "startedAt": "2026-12-02T13:59:16.649Z",
+    "finishedAt": "2026-12-02T13:59:17.168Z",
     "recordsFound": 0,
     "recordsChanged": 0,
     "warnings": [
