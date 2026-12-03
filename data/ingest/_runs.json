@@ -1,8 +1,8 @@
 {
   "ansg": {
     "status": "unchanged",
-    "startedAt": "2026-12-02T13:59:12.128Z",
-    "finishedAt": "2026-12-02T13:59:16.649Z",
+    "startedAt": "2026-12-03T18:19:51.884Z",
+    "finishedAt": "2026-12-03T18:19:56.417Z",
     "recordsFound": 246,
     "recordsChanged": 0,
     "warnings": [
@@ -40,7 +40,7 @@
     ],
     "sourceVersion": "4|\"904\"",
     "guardDecision": "accepted",
-    "lastSuccessAt": "2026-12-02T13:59:16.649Z",
+    "lastSuccessAt": "2026-12-03T18:19:56.417Z",
     "contentHash": "46cd885208021cba1bd79be78c8cd7d7ebcec39a37d2973515259f6141750908"
   },
   "safa": {
@@ -56,8 +56,8 @@
   },
   "pge": {
     "status": "failed",
-    "startedAt": "2026-12-02T13:59:16.649Z",
-    "finishedAt": "2026-12-02T13:59:17.168Z",
+    "startedAt": "2026-12-03T18:19:56.417Z",
+    "finishedAt": "2026-12-03T18:19:57.030Z",
     "recordsFound": 0,
     "recordsChanged": 0,
     "warnings": [
@@ -68,8 +68,8 @@
   },
   "club-websites": {
     "status": "unchanged",
-    "startedAt": "2026-11-29T22:46:03.357Z",
-    "finishedAt": "2026-11-29T22:50:41.609Z",
+    "startedAt": "2026-12-03T18:19:57.030Z",
+    "finishedAt": "2026-12-03T18:24:49.544Z",
     "recordsFound": 15,
     "recordsChanged": 0,
     "warnings": [
@@ -78,9 +78,6 @@
       "Western Victorian Hang Gliding Club Inc: website not read (robots.txt does not allow https://www.wvhgc.tidyhq.com/)",
       "Hawkes Bay club: website not read (robots.txt does not allow https://www.soarhawkesbay.co.nz)"
     ],
-    "guardDecision": "accepted",
-    "lastSuccessAt": "2026-11-29T22:50:41.609Z",
-    "contentHash": "4fcad1c90d5a41f970b4010d64b5e64277719c8789f87e370f8206037f7c6985",
     "info": [
       "ACT Hang-gliding and Paragliding Association (ACTHPA): its website names 7 of the 8 sites listed for it",
       "Blue Mountains Hang Gliding Club Inc: nothing to collect",
@@ -115,6 +112,9 @@
       "Southern club: nothing to collect",
       "Tasman club: nothing to collect",
       "Wellington club: nothing to collect"
-    ]
+    ],
+    "guardDecision": "accepted",
+    "lastSuccessAt": "2026-12-03T18:24:49.544Z",
+    "contentHash": "4fcad1c90d5a41f970b4010d64b5e64277719c8789f87e370f8206037f7c6985"
   }
 }
