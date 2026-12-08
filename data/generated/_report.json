@@ -615,11 +615,11 @@
   },
   "providers": {
     "ansg": {
-      "status": "unchanged",
-      "startedAt": "2026-12-06T22:50:45.991Z",
-      "finishedAt": "2026-12-06T22:50:49.944Z",
+      "status": "warning",
+      "startedAt": "2026-12-08T05:18:29.621Z",
+      "finishedAt": "2026-12-08T05:18:35.475Z",
       "recordsFound": 246,
-      "recordsChanged": 0,
+      "recordsChanged": 246,
       "warnings": [
         "Eucla: wind directions not readable (\"none\")",
         "Barn Hill (The Bluff): wind directions not readable (\"none\")",
@@ -632,6 +632,7 @@
         "Warriewood: wind directions not readable (\"none\")",
         "Bungan: wind directions not readable (\"none\")",
         "Conargo (Deniliquin): wind directions not readable (\"none\")",
+        "Mt Blackheath: wind directions not readable (\"Main launch: WSW - WNW, HG < 15 knots, PG < 15 knots.\")",
         "Table Rock: wind directions not readable (\"none\")",
         "Portland: wind directions not readable (\"Various - all except N\")",
         "Mentone: wind directions not readable (\"none\")",
@@ -654,25 +655,25 @@
         "Black Cliffs: wind directions not readable (\"none\")"
       ],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-12-06T22:50:49.944Z",
-      "contentHash": "46cd885208021cba1bd79be78c8cd7d7ebcec39a37d2973515259f6141750908",
-      "sourceVersion": "4|\"904\""
+      "lastSuccessAt": "2026-12-08T05:18:35.475Z",
+      "contentHash": "83af0633e6b9217dea418e5c4dc57e30a96e29d2b72cc0eed2438ff2340f538e",
+      "sourceVersion": "4|\"906\""
     },
     "safa": {
-      "status": "ok",
-      "startedAt": "2026-12-01T07:06:55.294Z",
-      "finishedAt": "2026-12-01T07:10:15.694Z",
+      "status": "unchanged",
+      "startedAt": "2026-12-08T05:14:55.328Z",
+      "finishedAt": "2026-12-08T05:18:29.621Z",
       "recordsFound": 117,
-      "recordsChanged": 117,
+      "recordsChanged": 0,
       "warnings": [],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-12-01T07:10:15.695Z",
+      "lastSuccessAt": "2026-12-08T05:18:29.621Z",
       "contentHash": "688a2465177907faa66daf2fff2a2e481ffc7de76cedb4321fa14ff15141867b"
     },
     "pge": {
       "status": "failed",
-      "startedAt": "2026-12-06T22:50:49.944Z",
-      "finishedAt": "2026-12-06T22:50:50.584Z",
+      "startedAt": "2026-12-08T05:18:35.475Z",
+      "finishedAt": "2026-12-08T05:18:36.022Z",
       "recordsFound": 0,
       "recordsChanged": 0,
       "warnings": [
