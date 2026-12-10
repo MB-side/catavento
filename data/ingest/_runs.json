@@ -1,8 +1,8 @@
 {
   "ansg": {
     "status": "unchanged",
-    "startedAt": "2026-12-09T01:57:59.064Z",
-    "finishedAt": "2026-12-09T01:58:03.717Z",
+    "startedAt": "2026-12-10T06:20:02.254Z",
+    "finishedAt": "2026-12-10T06:20:06.725Z",
     "recordsFound": 246,
     "recordsChanged": 0,
     "warnings": [
@@ -41,7 +41,7 @@
     ],
     "sourceVersion": "4|\"906\"",
     "guardDecision": "accepted",
-    "lastSuccessAt": "2026-12-09T01:58:03.717Z",
+    "lastSuccessAt": "2026-12-10T06:20:06.725Z",
     "contentHash": "83af0633e6b9217dea418e5c4dc57e30a96e29d2b72cc0eed2438ff2340f538e"
   },
   "safa": {
@@ -57,8 +57,8 @@
   },
   "pge": {
     "status": "failed",
-    "startedAt": "2026-12-09T01:58:03.717Z",
-    "finishedAt": "2026-12-09T01:58:04.834Z",
+    "startedAt": "2026-12-10T06:20:06.725Z",
+    "finishedAt": "2026-12-10T06:20:07.167Z",
     "recordsFound": 0,
     "recordsChanged": 0,
     "warnings": [
@@ -69,8 +69,8 @@
   },
   "club-websites": {
     "status": "warning",
-    "startedAt": "2026-12-06T22:50:50.585Z",
-    "finishedAt": "2026-12-06T22:55:08.572Z",
+    "startedAt": "2026-12-10T06:20:07.168Z",
+    "finishedAt": "2026-12-10T06:24:06.036Z",
     "recordsFound": 14,
     "recordsChanged": 15,
     "warnings": [
@@ -81,8 +81,8 @@
       "Hawkes Bay club: website not read (robots.txt does not allow https://www.soarhawkesbay.co.nz)"
     ],
     "guardDecision": "accepted",
-    "lastSuccessAt": "2026-12-06T22:55:08.572Z",
-    "contentHash": "c50b6148aa453747a1d83d15aa5175b0af0ec21ce38fab33b77e271fc13f0545",
+    "lastSuccessAt": "2026-12-10T06:24:06.036Z",
+    "contentHash": "7880bd0f39cda1918d42242d7ddf08d71cd623d96d6086161721c3f369a220ef",
     "info": [
       "ACT Hang-gliding and Paragliding Association (ACTHPA): its website names 7 of the 8 sites listed for it",
       "Blue Mountains Hang Gliding Club Inc: nothing to collect",
