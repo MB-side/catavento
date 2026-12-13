@@ -1,10 +1,10 @@
 {
   "ansg": {
-    "status": "warning",
-    "startedAt": "2026-12-12T08:18:20.463Z",
-    "finishedAt": "2026-12-12T08:18:26.550Z",
+    "status": "unchanged",
+    "startedAt": "2026-12-13T06:31:34.379Z",
+    "finishedAt": "2026-12-13T06:31:38.522Z",
     "recordsFound": 246,
-    "recordsChanged": 246,
+    "recordsChanged": 0,
     "warnings": [
       "Eucla: wind directions not readable (\"none\")",
       "Barn Hill (The Bluff): wind directions not readable (\"none\")",
@@ -39,10 +39,10 @@
       "Gull Rock: wind directions not readable (\"none\")",
       "Black Cliffs: wind directions not readable (\"none\")"
     ],
+    "sourceVersion": "4|\"907\"",
     "guardDecision": "accepted",
-    "lastSuccessAt": "2026-12-12T08:18:26.550Z",
-    "contentHash": "e5d749167189e8986ed5633847e091e088066847d8e7fb3a7be531cc3fa1dd6f",
-    "sourceVersion": "4|\"907\""
+    "lastSuccessAt": "2026-12-13T06:31:38.522Z",
+    "contentHash": "e5d749167189e8986ed5633847e091e088066847d8e7fb3a7be531cc3fa1dd6f"
   },
   "safa": {
     "status": "unchanged",
@@ -57,8 +57,8 @@
   },
   "pge": {
     "status": "failed",
-    "startedAt": "2026-12-12T08:18:26.550Z",
-    "finishedAt": "2026-12-12T08:18:27.052Z",
+    "startedAt": "2026-12-13T06:31:38.522Z",
+    "finishedAt": "2026-12-13T06:31:39.284Z",
     "recordsFound": 0,
     "recordsChanged": 0,
     "warnings": [
@@ -68,11 +68,11 @@
     "contentHash": "22541882c7e98b019e6a8a7062dff1cd93cfb5a6ec82f589b9befd9b5ed29779"
   },
   "club-websites": {
-    "status": "warning",
-    "startedAt": "2026-12-10T06:20:07.168Z",
-    "finishedAt": "2026-12-10T06:24:06.036Z",
+    "status": "unchanged",
+    "startedAt": "2026-12-13T06:31:39.284Z",
+    "finishedAt": "2026-12-13T06:36:15.562Z",
     "recordsFound": 14,
-    "recordsChanged": 15,
+    "recordsChanged": 0,
     "warnings": [
       "Hang Gliding & Paragliding Association of Western Australia (HGAWA): website not read (robots.txt does not allow https://www.flywa.com.au/)",
       "Southern Microlight Club Inc: website not read (robots.txt does not allow https://www.southernmicrolightclub.com.au/)",
@@ -80,9 +80,6 @@
       "Western Victorian Hang Gliding Club Inc: website not read (robots.txt does not allow https://www.wvhgc.tidyhq.com/)",
       "Hawkes Bay club: website not read (robots.txt does not allow https://www.soarhawkesbay.co.nz)"
     ],
-    "guardDecision": "accepted",
-    "lastSuccessAt": "2026-12-10T06:24:06.036Z",
-    "contentHash": "7880bd0f39cda1918d42242d7ddf08d71cd623d96d6086161721c3f369a220ef",
     "info": [
       "ACT Hang-gliding and Paragliding Association (ACTHPA): its website names 7 of the 8 sites listed for it",
       "Blue Mountains Hang Gliding Club Inc: nothing to collect",
@@ -116,6 +113,9 @@
       "Southern club: nothing to collect",
       "Tasman club: nothing to collect",
       "Wellington club: nothing to collect"
-    ]
+    ],
+    "guardDecision": "accepted",
+    "lastSuccessAt": "2026-12-13T06:36:15.562Z",
+    "contentHash": "7880bd0f39cda1918d42242d7ddf08d71cd623d96d6086161721c3f369a220ef"
   }
 }
