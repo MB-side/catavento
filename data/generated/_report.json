@@ -10,7 +10,7 @@
       "providers": 24,
       "offerings": 1,
       "events": 6,
-      "notices": 40,
+      "notices": 41,
       "overviewSites": 9397
     },
     "warnings": [
@@ -616,8 +616,8 @@
   "providers": {
     "ansg": {
       "status": "unchanged",
-      "startedAt": "2026-12-15T12:56:32.608Z",
-      "finishedAt": "2026-12-15T12:56:36.782Z",
+      "startedAt": "2026-12-16T07:44:08.733Z",
+      "finishedAt": "2026-12-16T07:44:12.956Z",
       "recordsFound": 246,
       "recordsChanged": 0,
       "warnings": [
@@ -655,7 +655,7 @@
         "Black Cliffs: wind directions not readable (\"none\")"
       ],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-12-15T12:56:36.782Z",
+      "lastSuccessAt": "2026-12-16T07:44:12.956Z",
       "contentHash": "e5d749167189e8986ed5633847e091e088066847d8e7fb3a7be531cc3fa1dd6f",
       "sourceVersion": "4|\"907\""
     },
@@ -672,8 +672,8 @@
     },
     "pge": {
       "status": "failed",
-      "startedAt": "2026-12-15T12:56:36.782Z",
-      "finishedAt": "2026-12-15T12:56:37.446Z",
+      "startedAt": "2026-12-16T07:44:12.956Z",
+      "finishedAt": "2026-12-16T07:44:13.704Z",
       "recordsFound": 0,
       "recordsChanged": 0,
       "warnings": [
@@ -683,21 +683,20 @@
       "contentHash": "22541882c7e98b019e6a8a7062dff1cd93cfb5a6ec82f589b9befd9b5ed29779"
     },
     "club-websites": {
-      "status": "unchanged",
-      "startedAt": "2026-12-13T06:31:39.284Z",
-      "finishedAt": "2026-12-13T06:36:15.562Z",
-      "recordsFound": 14,
-      "recordsChanged": 0,
+      "status": "warning",
+      "startedAt": "2026-12-16T07:44:13.704Z",
+      "finishedAt": "2026-12-16T07:48:47.531Z",
+      "recordsFound": 15,
+      "recordsChanged": 16,
       "warnings": [
-        "Hang Gliding & Paragliding Association of Western Australia (HGAWA): website not read (robots.txt does not allow https://www.flywa.com.au/)",
         "Southern Microlight Club Inc: website not read (robots.txt does not allow https://www.southernmicrolightclub.com.au/)",
         "The Pico Club Incorporated: website not read (robots.txt does not allow https://www.thepico.com.au/)",
         "Western Victorian Hang Gliding Club Inc: website not read (robots.txt does not allow https://www.wvhgc.tidyhq.com/)",
         "Hawkes Bay club: website not read (robots.txt does not allow https://www.soarhawkesbay.co.nz)"
       ],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-12-13T06:36:15.562Z",
-      "contentHash": "7880bd0f39cda1918d42242d7ddf08d71cd623d96d6086161721c3f369a220ef",
+      "lastSuccessAt": "2026-12-16T07:48:47.531Z",
+      "contentHash": "1b229749b9cbbbf2d69251cd8554a96ee934af9d91cc3861807c4e5a3beeb6df",
       "info": [
         "ACT Hang-gliding and Paragliding Association (ACTHPA): its website names 7 of the 8 sites listed for it",
         "Blue Mountains Hang Gliding Club Inc: nothing to collect",
@@ -705,6 +704,7 @@
         "Canungra Hang Gliding Club Inc: its website names 3 of the 4 sites listed for it",
         "Central Coast Sky Surfers Inc: its website names 1 of the 2 sites listed for it",
         "Dynasoarers Hang Gliding Club Inc: its website names 5 of the 17 sites listed for it",
+        "Hang Gliding & Paragliding Association of Western Australia (HGAWA): nothing to collect",
         "Illawarra Gliding Club Inc: nothing to collect",
         "Manilla Skysailors Inc: its website names 1 of the 1 sites listed for it",
         "Melbourne Hang Gliding Club Inc: nothing to collect",
@@ -727,7 +727,7 @@
         "Wicked Wings Toowoomba/Killarney HG & PG Club Inc: its website names 3 of the 3 sites listed for it",
         "Auckland club: nothing to collect",
         "Bay of Plenty club: nothing to collect",
-        "Canterbury club: 1 news",
+        "Canterbury club: 2 news",
         "Southern club: nothing to collect",
         "Tasman club: nothing to collect",
         "Wellington club: nothing to collect"

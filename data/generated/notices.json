@@ -1,5 +1,23 @@
 [
   {
+    "id": "notice:club:eae4f7fdb34d",
+    "title": "Safety Tune-up club night",
+    "date": "2026-12-15",
+    "url": "https://www.chgpc.org.nz/post/safety-tune-up-club-night",
+    "country": "NZ",
+    "scope": "club",
+    "orgId": "org:nz:canterbury-club",
+    "sources": [
+      {
+        "providerId": "club-websites",
+        "url": "https://www.chgpc.org.nz/blog-feed.xml",
+        "fetchedAt": "2026-12-16T07:44:13.704Z",
+        "licence": "facts",
+        "contentHash": "1b229749b9cbbbf2d69251cd8554a96ee934af9d91cc3861807c4e5a3beeb6df"
+      }
+    ]
+  },
+  {
     "id": "notice:safa:05c10ff173a1",
     "title": "Gin Gliders Safety Notice: GTO 3 Line Length",
     "date": "2026-10-14",
@@ -45,9 +63,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.chgpc.org.nz/blog-feed.xml",
-        "fetchedAt": "2026-12-10T06:20:07.168Z",
+        "fetchedAt": "2026-12-16T07:44:13.704Z",
         "licence": "facts",
-        "contentHash": "7880bd0f39cda1918d42242d7ddf08d71cd623d96d6086161721c3f369a220ef"
+        "contentHash": "1b229749b9cbbbf2d69251cd8554a96ee934af9d91cc3861807c4e5a3beeb6df"
       }
     ]
   },
