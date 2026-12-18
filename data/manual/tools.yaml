@@ -21,6 +21,11 @@
   group: forecasts
   summary: An experimental forecast that uses AI to estimate how suitable each coming day is for flying and for cross-country. Covers Europe; it showed nothing for Australia or New Zealand when we checked. Free; run by one pilot in France.
   checked: 2026-11-06
+- name: Spedmo
+  url: https://www.spedmo.com/explore?day=today
+  group: forecasts
+  summary: A world map of paragliding sites with an hour-by-hour forecast for each, plus flight logs with replay and a live map of pilots in the air. It listed 133 Australian and 64 New Zealand sites when we checked. Browse without an account; sign in to follow your sites and log flights.
+  checked: 2026-12-18
 
 # Live wind
 - name: FreeFlightWx

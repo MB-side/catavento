@@ -27,6 +27,14 @@
     "checked": "2026-11-06"
   },
   {
+    "id": "tool:spedmo",
+    "name": "Spedmo",
+    "url": "https://www.spedmo.com/explore?day=today",
+    "group": "forecasts",
+    "summary": "A world map of paragliding sites with an hour-by-hour forecast for each, plus flight logs with replay and a live map of pilots in the air. It listed 133 Australian and 64 New Zealand sites when we checked. Browse without an account; sign in to follow your sites and log flights.",
+    "checked": "2026-12-18"
+  },
+  {
     "id": "tool:freeflightwx",
     "name": "FreeFlightWx",
     "url": "https://freeflightwx.com/",
