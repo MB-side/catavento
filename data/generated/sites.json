@@ -964,8 +964,13 @@
     "siteGuideUrl": "https://siteguide.org.au/Sites/Details/Cooks%20Terrace",
     "typeText": "Coastal Cliff",
     "heightText": "25m / 82' AMSL",
-    "windRanges": [],
-    "windRangeLabel": "See official details",
+    "windRanges": [
+      {
+        "fromDeg": 67.5,
+        "toDeg": 112.5
+      }
+    ],
+    "windRangeLabel": "ENE–ESE",
     "status": "open",
     "stewardRole": "club",
     "listedContact": {
@@ -1007,7 +1012,11 @@
         "contentHash": "1b229749b9cbbbf2d69251cd8554a96ee934af9d91cc3861807c4e5a3beeb6df"
       }
     ],
-    "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club"
+    "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club",
+    "windSource": {
+      "name": "Sydney Paragliding and Hang Gliding Club (SPHGC)",
+      "url": "https://www.flysydney.com.au/public/pages/site-guides"
+    }
   },
   {
     "id": "site:au:nsw:crackneck-lookout",

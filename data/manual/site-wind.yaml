@@ -7,3 +7,9 @@
   org: org:au:mid-north-coast-flyers
   source: https://mncf.tidyhq.com/public/pages/bartletts-reserve
   checked: 2026-10-13
+
+- site: site:au:nsw:cooks-terrace
+  wind: ENE to ESE
+  org: org:au:sydney-paragliding-and-hang-gliding-club
+  source: https://www.flysydney.com.au/public/pages/site-guides
+  checked: 2026-12-18
