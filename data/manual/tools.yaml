@@ -64,6 +64,11 @@
   group: flights
   summary: The online cross-country contest where pilots upload their flights; anyone can browse them by country and site.
   checked: 2026-11-06
+- name: Spedmo
+  url: https://www.spedmo.com/explore
+  group: flights
+  summary: A map of paragliding sites with an hour-by-hour outlook for the next 7 days at each one, plus who is going, recent flights with replays and site notes.
+  checked: 2026-12-18
 - name: Australian PPG XContest
   url: https://paramotors.xcontest.org/ppgxc-australia
   group: flights

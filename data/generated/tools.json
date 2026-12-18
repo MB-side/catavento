@@ -89,6 +89,14 @@
     "checked": "2026-11-06"
   },
   {
+    "id": "tool:spedmo",
+    "name": "Spedmo",
+    "url": "https://www.spedmo.com/explore",
+    "group": "flights",
+    "summary": "A map of paragliding sites with an hour-by-hour outlook for the next 7 days at each one, plus who is going, recent flights with replays and site notes.",
+    "checked": "2026-12-18"
+  },
+  {
     "id": "tool:australian-ppg-xcontest",
     "name": "Australian PPG XContest",
     "url": "https://paramotors.xcontest.org/ppgxc-australia",
