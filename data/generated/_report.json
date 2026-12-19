@@ -616,8 +616,8 @@
   "providers": {
     "ansg": {
       "status": "unchanged",
-      "startedAt": "2026-12-18T20:40:10.370Z",
-      "finishedAt": "2026-12-18T20:40:14.198Z",
+      "startedAt": "2026-12-19T19:54:43.716Z",
+      "finishedAt": "2026-12-19T19:54:48.083Z",
       "recordsFound": 246,
       "recordsChanged": 0,
       "warnings": [
@@ -655,7 +655,7 @@
         "Black Cliffs: wind directions not readable (\"none\")"
       ],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-12-18T20:40:14.198Z",
+      "lastSuccessAt": "2026-12-19T19:54:48.083Z",
       "contentHash": "e5d749167189e8986ed5633847e091e088066847d8e7fb3a7be531cc3fa1dd6f",
       "sourceVersion": "4|\"907\""
     },
@@ -672,8 +672,8 @@
     },
     "pge": {
       "status": "failed",
-      "startedAt": "2026-12-18T20:40:14.198Z",
-      "finishedAt": "2026-12-18T20:40:15.016Z",
+      "startedAt": "2026-12-19T19:54:48.083Z",
+      "finishedAt": "2026-12-19T19:54:48.640Z",
       "recordsFound": 0,
       "recordsChanged": 0,
       "warnings": [
@@ -683,11 +683,11 @@
       "contentHash": "22541882c7e98b019e6a8a7062dff1cd93cfb5a6ec82f589b9befd9b5ed29779"
     },
     "club-websites": {
-      "status": "warning",
-      "startedAt": "2026-12-16T07:44:13.704Z",
-      "finishedAt": "2026-12-16T07:48:47.531Z",
+      "status": "unchanged",
+      "startedAt": "2026-12-19T19:54:48.640Z",
+      "finishedAt": "2026-12-19T19:59:26.039Z",
       "recordsFound": 15,
-      "recordsChanged": 16,
+      "recordsChanged": 0,
       "warnings": [
         "Southern Microlight Club Inc: website not read (robots.txt does not allow https://www.southernmicrolightclub.com.au/)",
         "The Pico Club Incorporated: website not read (robots.txt does not allow https://www.thepico.com.au/)",
@@ -695,7 +695,7 @@
         "Hawkes Bay club: website not read (robots.txt does not allow https://www.soarhawkesbay.co.nz)"
       ],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-12-16T07:48:47.531Z",
+      "lastSuccessAt": "2026-12-19T19:59:26.039Z",
       "contentHash": "1b229749b9cbbbf2d69251cd8554a96ee934af9d91cc3861807c4e5a3beeb6df",
       "info": [
         "ACT Hang-gliding and Paragliding Association (ACTHPA): its website names 7 of the 8 sites listed for it",
