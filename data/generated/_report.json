@@ -616,8 +616,8 @@
   "providers": {
     "ansg": {
       "status": "unchanged",
-      "startedAt": "2026-12-22T21:40:09.819Z",
-      "finishedAt": "2026-12-22T21:40:13.864Z",
+      "startedAt": "2026-12-23T21:25:22.534Z",
+      "finishedAt": "2026-12-23T21:25:26.361Z",
       "recordsFound": 246,
       "recordsChanged": 0,
       "warnings": [
@@ -655,7 +655,7 @@
         "Black Cliffs: wind directions not readable (\"none\")"
       ],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-12-22T21:40:13.864Z",
+      "lastSuccessAt": "2026-12-23T21:25:26.361Z",
       "contentHash": "e5d749167189e8986ed5633847e091e088066847d8e7fb3a7be531cc3fa1dd6f",
       "sourceVersion": "4|\"907\""
     },
@@ -672,8 +672,8 @@
     },
     "pge": {
       "status": "failed",
-      "startedAt": "2026-12-22T21:40:13.864Z",
-      "finishedAt": "2026-12-22T21:40:14.584Z",
+      "startedAt": "2026-12-23T21:25:26.361Z",
+      "finishedAt": "2026-12-23T21:25:27.029Z",
       "recordsFound": 0,
       "recordsChanged": 0,
       "warnings": [
