@@ -615,11 +615,11 @@
   },
   "providers": {
     "ansg": {
-      "status": "warning",
-      "startedAt": "2026-12-29T22:21:09.663Z",
-      "finishedAt": "2026-12-29T22:21:15.371Z",
+      "status": "unchanged",
+      "startedAt": "2026-12-31T00:05:38.986Z",
+      "finishedAt": "2026-12-31T00:05:43.267Z",
       "recordsFound": 246,
-      "recordsChanged": 246,
+      "recordsChanged": 0,
       "warnings": [
         "Eucla: wind directions not readable (\"none\")",
         "Barn Hill (The Bluff): wind directions not readable (\"none\")",
@@ -655,7 +655,7 @@
         "Black Cliffs: wind directions not readable (\"none\")"
       ],
       "guardDecision": "accepted",
-      "lastSuccessAt": "2026-12-29T22:21:15.371Z",
+      "lastSuccessAt": "2026-12-31T00:05:43.267Z",
       "contentHash": "254c464855a6ebe9d5af448895d499397b284f35cb17fc9f9e715048f40fd21a",
       "sourceVersion": "4|\"908\""
     },
@@ -672,8 +672,8 @@
     },
     "pge": {
       "status": "failed",
-      "startedAt": "2026-12-29T22:21:15.372Z",
-      "finishedAt": "2026-12-29T22:21:15.968Z",
+      "startedAt": "2026-12-31T00:05:43.267Z",
+      "finishedAt": "2026-12-31T00:05:43.872Z",
       "recordsFound": 0,
       "recordsChanged": 0,
       "warnings": [
