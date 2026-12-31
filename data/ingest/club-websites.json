@@ -1,7 +1,7 @@
 {
   "providerId": "club-websites",
-  "fetchedAt": "2026-12-29T00:41:57.360Z",
-  "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651",
+  "fetchedAt": "2026-12-31T22:00:19.916Z",
+  "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44",
   "events": [],
   "notices": [
     {
@@ -16,9 +16,9 @@
         {
           "providerId": "club-websites",
           "url": "https://www.chgpc.org.nz/blog-feed.xml",
-          "fetchedAt": "2026-12-29T00:41:57.360Z",
+          "fetchedAt": "2026-12-31T22:00:19.916Z",
           "licence": "facts",
-          "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+          "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
         }
       ]
     },
@@ -34,9 +34,9 @@
         {
           "providerId": "club-websites",
           "url": "https://www.chgpc.org.nz/blog-feed.xml",
-          "fetchedAt": "2026-12-29T00:41:57.360Z",
+          "fetchedAt": "2026-12-31T22:00:19.916Z",
           "licence": "facts",
-          "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+          "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
         }
       ]
     }
@@ -58,9 +58,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://acthpa.org/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -75,24 +75,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.flycanungra.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
-      }
-    },
-    {
-      "id": "evidence:org:au:central-coast-sky-surfers:b1cb65b6",
-      "orgId": "org:au:central-coast-sky-surfers",
-      "url": "https://www.centralcoastskysurfers.com/flying-sites/",
-      "siteIds": [
-        "site:au:nsw:crackneck-lookout"
-      ],
-      "source": {
-        "providerId": "club-websites",
-        "url": "https://www.centralcoastskysurfers.com/flying-sites/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
-        "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -109,9 +94,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.dynasoarers.vhpa.org.au/sites.shtml",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -124,9 +109,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.mss.org.au/Information/LaunchSites/tabid/76/Default.aspx",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -141,9 +126,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://mncf.tidyhq.com/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -164,9 +149,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -182,9 +167,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://sites.google.com/site/sahpgahome/ourflyingsites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -198,9 +183,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.flystanwell.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -218,9 +203,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.freeflyers.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -238,9 +223,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/public/pages/site-guides",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -254,9 +239,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     },
     {
@@ -271,9 +256,9 @@
       "source": {
         "providerId": "club-websites",
         "url": "https://www.wickedwings.com.au/about",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     }
   ]

@@ -58,9 +58,9 @@
       {
         "providerId": "club-websites",
         "url": "https://acthpa.org/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:act-hang-gliding-and-paragliding-association"
@@ -182,9 +182,9 @@
       {
         "providerId": "club-websites",
         "url": "https://mncf.tidyhq.com/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       },
       {
         "providerId": "club-websites",
@@ -559,9 +559,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/public/pages/site-guides",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club"
@@ -1007,9 +1007,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/public/pages/site-guides",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club",
@@ -1037,7 +1037,7 @@
     ],
     "windRangeLabel": "E–SE",
     "status": "open",
-    "stewardRole": "club",
+    "stewardRole": "unknown",
     "listedContact": {
       "name": "Central Coast Sky Surfers Inc",
       "url": "http://www.centralcoastskysurfers.com/",
@@ -1074,16 +1074,8 @@
         "fetchedAt": "2026-12-29T22:21:15.134Z",
         "licence": "facts",
         "contentHash": "254c464855a6ebe9d5af448895d499397b284f35cb17fc9f9e715048f40fd21a"
-      },
-      {
-        "providerId": "club-websites",
-        "url": "https://www.centralcoastskysurfers.com/flying-sites/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
-        "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
       }
-    ],
-    "stewardOrgId": "org:au:central-coast-sky-surfers"
+    ]
   },
   {
     "id": "site:au:nsw:crescent-head",
@@ -1743,9 +1735,9 @@
       {
         "providerId": "club-websites",
         "url": "https://mncf.tidyhq.com/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:mid-north-coast-flyers"
@@ -1937,9 +1929,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flystanwell.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:stanwell-park-hang-gliding-paragliding-club"
@@ -2015,9 +2007,9 @@
       {
         "providerId": "club-websites",
         "url": "https://acthpa.org/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:act-hang-gliding-and-paragliding-association"
@@ -2360,9 +2352,9 @@
       {
         "providerId": "club-websites",
         "url": "https://acthpa.org/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:act-hang-gliding-and-paragliding-association"
@@ -2426,9 +2418,9 @@
       {
         "providerId": "club-websites",
         "url": "https://acthpa.org/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:act-hang-gliding-and-paragliding-association"
@@ -2492,9 +2484,9 @@
       {
         "providerId": "club-websites",
         "url": "https://acthpa.org/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:act-hang-gliding-and-paragliding-association"
@@ -2725,9 +2717,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club"
@@ -2848,9 +2840,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club"
@@ -2992,9 +2984,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.mss.org.au/Information/LaunchSites/tabid/76/Default.aspx",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:manilla-skysailors"
@@ -3335,9 +3327,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/public/pages/site-guides",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club"
@@ -3948,9 +3940,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/public/pages/site-guides",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club"
@@ -4242,9 +4234,9 @@
       {
         "providerId": "club-websites",
         "url": "https://acthpa.org/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:act-hang-gliding-and-paragliding-association"
@@ -4531,9 +4523,9 @@
       {
         "providerId": "club-websites",
         "url": "https://mncf.tidyhq.com/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:mid-north-coast-flyers"
@@ -4817,9 +4809,9 @@
       {
         "providerId": "club-websites",
         "url": "https://acthpa.org/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:act-hang-gliding-and-paragliding-association"
@@ -4927,9 +4919,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flystanwell.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:stanwell-park-hang-gliding-paragliding-club"
@@ -5256,9 +5248,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/public/pages/site-guides",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club"
@@ -5404,9 +5396,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flysydney.com.au/public/pages/site-guides",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sydney-paragliding-and-hang-gliding-club"
@@ -5821,9 +5813,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flycanungra.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:canungra-hang-gliding-club"
@@ -5920,9 +5912,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.freeflyers.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sunshine-coast-free-flyers-association"
@@ -6263,9 +6255,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flycanungra.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:canungra-hang-gliding-club"
@@ -6761,9 +6753,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.wickedwings.com.au/about",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:wicked-wings-toowoomba-killarney-hg-pg-club"
@@ -6899,9 +6891,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.wickedwings.com.au/about",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:wicked-wings-toowoomba-killarney-hg-pg-club"
@@ -7213,9 +7205,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.flycanungra.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:canungra-hang-gliding-club"
@@ -7276,9 +7268,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.freeflyers.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sunshine-coast-free-flyers-association"
@@ -7535,9 +7527,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.freeflyers.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sunshine-coast-free-flyers-association",
@@ -7720,9 +7712,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.freeflyers.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sunshine-coast-free-flyers-association"
@@ -7954,9 +7946,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.freeflyers.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sunshine-coast-free-flyers-association"
@@ -8016,9 +8008,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.freeflyers.com.au/",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:sunshine-coast-free-flyers-association",
@@ -8192,9 +8184,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.wickedwings.com.au/about",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:wicked-wings-toowoomba-killarney-hg-pg-club"
@@ -8325,9 +8317,9 @@
       {
         "providerId": "club-websites",
         "url": "https://sites.google.com/site/sahpgahome/ourflyingsites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:south-australian-hang-gliding-paragliding-association"
@@ -9066,9 +9058,9 @@
       {
         "providerId": "club-websites",
         "url": "https://sites.google.com/site/sahpgahome/ourflyingsites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:south-australian-hang-gliding-paragliding-association"
@@ -9398,9 +9390,9 @@
       {
         "providerId": "club-websites",
         "url": "https://sites.google.com/site/sahpgahome/ourflyingsites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:south-australian-hang-gliding-paragliding-association"
@@ -9666,9 +9658,9 @@
       {
         "providerId": "club-websites",
         "url": "https://sites.google.com/site/sahpgahome/ourflyingsites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:south-australian-hang-gliding-paragliding-association"
@@ -11704,9 +11696,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.dynasoarers.vhpa.org.au/sites.shtml",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:dynasoarers-hang-gliding-club"
@@ -11768,9 +11760,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.dynasoarers.vhpa.org.au/sites.shtml",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:dynasoarers-hang-gliding-club"
@@ -13212,9 +13204,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
@@ -13523,9 +13515,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
@@ -13785,9 +13777,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
@@ -13845,9 +13837,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
@@ -14196,9 +14188,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
@@ -14678,9 +14670,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
@@ -14781,9 +14773,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
@@ -14845,9 +14837,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.dynasoarers.vhpa.org.au/sites.shtml",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:dynasoarers-hang-gliding-club"
@@ -15002,9 +14994,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.dynasoarers.vhpa.org.au/sites.shtml",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:dynasoarers-hang-gliding-club"
@@ -15491,9 +15483,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.dynasoarers.vhpa.org.au/sites.shtml",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:dynasoarers-hang-gliding-club"
@@ -15607,9 +15599,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
@@ -15824,9 +15816,9 @@
       {
         "providerId": "club-websites",
         "url": "https://www.nevhgc.net/sites",
-        "fetchedAt": "2026-12-29T00:41:57.360Z",
+        "fetchedAt": "2026-12-31T22:00:19.916Z",
         "licence": "facts",
-        "contentHash": "6cdfcf574d3fe2261c07a631224f939535887dc18208cc8f35956302d888c651"
+        "contentHash": "60a2baad32daa7e7df0bc771a933bb9ad8cea48c70d953f4c0316757f4c59c44"
       }
     ],
     "stewardOrgId": "org:au:north-east-victoria-hang-gliding-club"
